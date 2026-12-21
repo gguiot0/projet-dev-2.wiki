@@ -125,7 +125,7 @@ Fédération provinciale : destinataire du document de résultats (F-14). Elle n
 * Origine : saisie manuelle sur place.
 * Conservation et confidentialité : données strictement locales, pertes à la fermeture de l'application.
 | Opération | Acteur | Fonctionnalité |
-|-----------|--------|----------------|
+| --------- | ------ | -------------- |
 | Créer / importer | Organisateur | F-01, F-02 |
 | Consulter | Organisateur | F-03, F-05, F-14, F-16 |
 | Consulter (nom uniquement, lecture seule) | Participants | F-13 |
