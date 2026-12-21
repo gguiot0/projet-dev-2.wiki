@@ -5,12 +5,12 @@ Informations sur le document
 ### Date de validation par le client : en attente de validation par Marc Delvaux
 |Version | Date | Modification|
 |--------|------|-------------|
-|1.0 | 29/10/2026 | Première version suite à l’entretien avec le client|
+|1.0 | 10/11/2026 | Première version suite au changement de groupe |
 |2.0 | [à compléter] | Refonte de la liste des fonctionnalités (F-01 à F-15) et des tableaux d’opérations sur les données|
 |3.0 | 07/12/2026 | Refonte complète : contexte, acteurs, règles métier (ajout de RM-07 à RM-10), données (ajout de D-04 à D-06), fonctionnalités (ajout de F-16 à F-19) avec exigences et critères d’acceptation, exigences non fonctionnelles, contraintes, budget, planning, validation, maintenance, questions ouvertes, glossaire. Les identifiants des versions précédentes (RM-01 à RM-06, D-01 à D-03, F-01 à F-15) sont conservés.|
-# Déclaration d’usage de l’IA: 
+# Déclaration d’usage de l’IA pour le projet :
 * Utilisation partielle de l'IA.
-* Uniquement pour donner des idées, avec verifications et tests.
+* Uniquement pour donner des idées, avec vérifications et tests.
 # 1. Contexte
 ## 1.1. Présentation du client / de l’entreprise
 * Le TTC Les Raquettes du Bois est un club de tennis de table situé à Ottignies. Il compte une soixantaine de membres. Son comité est composé de trois personnes : Marc Delvaux, président bénévole, et deux membres du comité, Jacques et René.
