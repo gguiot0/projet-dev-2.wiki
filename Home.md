@@ -22,31 +22,40 @@ Informations sur le document
 * Pour le club, deux enjeux dominent cette journée : la fiabilité des classements et des scores, et le respect du créneau de salle (de 9 h à 20 h).
 
 ## 1.2. Présentation du projet
-Situation actuelle. Marc Delvaux prépare le tournoi avec des fichiers Excel conçus en interne (macros comprises) : inscriptions, tirage des poules et préparation des feuilles de match. Le jour J, deux membres du comité tiennent la table de marque : ils encodent les scores en direct et gèrent les joueurs sur place. Cette organisation pose trois problèmes :
+### Situation actuelle
+Marc Delvaux prépare le tournoi avec des fichiers Excel conçus en interne (macros comprises) : inscriptions, tirage des poules et préparation des feuilles de match. Le jour J, deux membres du comité tiennent la table de marque : ils encodent les scores en direct et gèrent les joueurs sur place. Cette organisation pose trois problèmes :
 
-La fiabilité ; le fichier Excel plante parfois et commet des erreurs dans le calcul des classements de poule, en particulier dans les cas de départage. Avec une centaine de joueurs, la moindre erreur de classement ou de score fausse toute la journée et entraîne des contestations. Marc Delvaux passe aujourd’hui la nuit précédant le tournoi à tout vérifier.
-Le temps et la capacité d’accueil. La salle n’est mise à disposition que de 9 h à 20 h. Le club dispose, par convention avec la salle, de 12 tables, et le tournoi ne comporte que des matchs en simple, avec un arbitre par table : au plus 12 matchs (24 joueurs) se jouent donc en même temps. Tous les matchs doivent tenir dans ce créneau, ce qui impose une rotation continue des tables.
-La transmission des résultats. Après le tournoi, Marc Delvaux recopie à la main les résultats pour la fédération provinciale (pour chaque match, les numéros de licence des deux joueurs et le score) : une corvée de plusieurs heures.
-Parties prenantes.
+### La fiabilité
+* Le temps et la capacité d’accueil
+    La salle n’est mise à disposition que de 9 h à 20 h. Le club dispose, par convention avec la salle, de 12 tables, et le tournoi ne comporte que des matchs en simple, avec un arbitre par table : au plus 12 matchs (24 joueurs) se jouent donc en même temps. Tous les matchs doivent tenir dans ce créneau, ce qui impose une rotation continue des tables.
+* La transmission des résultats
+    Après le tournoi, Marc Delvaux recopie à la main les résultats pour la fédération provinciale (pour chaque match, les numéros de licence des deux joueurs et le score) : une corvée de plusieurs heures.
 
-Partie prenante	Rôle
-Marc Delvaux (président du club, coordonnateur du tournoi)	Client principal et commanditaire de la solution. Responsable de la préparation globale : inscriptions, constitution des poules, feuilles de match. Valide le cahier des charges et la recette.
-Jacques et René (membres du comité, bénévoles à la table de marque)	Encodent les scores en direct le jour J et gèrent les appels des joueurs sur place. Utilisateurs de l’application.
-Le Groupe 2TL2-5 (équipe informatique)	Prestataire. Réalise l’application.
-Les participants	Environ 100 joueurs qui s’affrontent lors du tournoi et qui consultent l’affichage des résultats et des classements.
-Les arbitres	Un arbitre par table. Leur rôle éventuel vis-à-vis de l’outil est à préciser (Q-14).
-La fédération provinciale	Récupère les résultats officiels des matchs (numéros de licence des deux joueurs et score) pour la mise à jour des classements fédéraux individuels.
-Grandes lignes du projet. Une application qui accompagne l’organisateur de l’inscription des joueurs à la transmission des résultats à la fédération : inscriptions, poules, feuilles de match, saisie des scores, classements, tableau final, affichage des résultats dans la salle et export des résultats.
+## Parties prenantes
+
+| Partie prenante | Rôle |
+|-----------------|------|
+|Marc Delvaux (président du club, coordonnateur du tournoi) | Client principal et commanditaire de la solution. Responsable de la préparation globale : inscriptions, constitution des poules, feuilles de match. Valide le cahier des charges et la recette. |
+| Jacques et René (membres du comité, bénévoles à la table de marque) | Encodent les scores en direct le jour J et gèrent les appels des joueurs sur place. Utilisateurs de l’application. |
+| Le Groupe 2TL2-5 (équipe informatique) | Prestataire. Réalise l’application. |
+| Les participants | Environ 100 joueurs qui s’affrontent lors du tournoi et qui consultent l’affichage des résultats et des classements. |
+| Les arbitres | Un arbitre par table. Leur rôle éventuel vis-à-vis de l’outil est à préciser (Q-14). |
+| La fédération provinciale | Récupère les résultats officiels des matchs (numéros de licence des deux joueurs et score) pour la mise à jour des classements fédéraux individuels. |
+
+### Grandes lignes du projet
+Une application qui accompagne l’organisateur de l’inscription des joueurs à la transmission des résultats à la fédération : inscriptions, poules, feuilles de match, saisie des scores, classements, tableau final, affichage des résultats dans la salle et export des résultats.
 
 ## 1.3. Objectifs du projet
-Fiabiliser les classements. L’outil calcule sans erreur les classements de poule, départages compris. Critère : sur les cas réels fournis par le client, 100 % des classements calculés sont conformes au règlement (recette, section 7).
-Supprimer la vérification manuelle de la veille. L’organisateur n’a plus à contrôler à la main les poules et les classements. Critère : confirmé par le client lors du tournoi test (J5).
-Couvrir la préparation et le suivi du tournoi. Inscriptions, poules, feuilles de match imprimées, encodage des scores et tableau final à élimination directe sont gérés par l’outil. Critère : toutes les fonctionnalités indispensables (section 3.1) sont validées en recette.
-Faire tenir tous les matchs dans le créneau de 9 h à 20 h. L’outil permet de suivre l’occupation des 12 tables (F-07). Critère : vérifié lors du tournoi test (J5).
-Supprimer la recopie manuelle des résultats pour la fédération. L’outil génère le document destiné à la fédération (F-14). Critère : pour chaque match terminé, le document contient les numéros de licence des deux joueurs et le score, conformément au modèle fourni par le client.
-Plus-value attendue. Élimination des erreurs de classement et des contestations le jour du tournoi ; gain de temps pour l’organisateur, qui n’a plus à effectuer les vérifications de la veille ; suppression de la recopie manuelle des résultats destinés à la fédération provinciale (plusieurs heures économisées après l’événement).
-
-Risques en cas de non-réalisation, alternatives. Les dysfonctionnements du fichier Excel actuel persistent et le risque d’erreur de classement le jour du tournoi demeure ; la vérification manuelle de la nuit précédente se poursuit. Le client a cherché des logiciels de gestion de tournoi : il en existe de génériques, mais aucun ne correspond exactement à son règlement, notamment pour les cas de départage en poule. L’alternative consiste donc à poursuivre avec Excel et ses macros, au détriment de la fiabilité de l’événement.
+* Fiabiliser les classements
+    L’outil calcule sans erreur les classements de poule, départages compris. Critère : sur les cas réels fournis par le client, 100 % des classements calculés sont conformes au règlement (recette, section 7).
+* Supprimer la vérification manuelle de la veille
+    L’organisateur n’a plus à contrôler à la main les poules et les classements. Critère : confirmé par le client lors du tournoi test (J5).
+* Couvrir la préparation et le suivi du tournoi
+    Inscriptions, poules, feuilles de match imprimées, encodage des scores et tableau final à élimination directe sont gérés par l’outil. Critère : toutes les fonctionnalités indispensables (section 3.1) sont validées en recette.
+* Supprimer la recopie manuelle des résultats pour la fédération
+    L’outil génère le document destiné à la fédération (F-14). Critère : pour chaque match terminé, le document contient les numéros de licence des deux joueurs et le score, conformément au modèle fourni par le client.
+### Plus-value attendue
+    Élimination des erreurs de classement et des contestations le jour du tournoi ; gain de temps pour l’organisateur, qui n’a plus à effectuer les vérifications de la veille ; suppression de la recopie manuelle des résultats destinés à la fédération provinciale (plusieurs heures économisées après l’événement).
 
 # 2. Description générale
 ## 2.1. Vue d’ensemble du produit et de son environnement
