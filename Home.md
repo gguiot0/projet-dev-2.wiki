@@ -79,18 +79,18 @@ Participants (lecture seule) : environ 100 joueurs. Ils consultent l’affichage
 Fédération provinciale : destinataire du document de résultats (F-14). Elle n’utilise pas l’application.
 
 ## 2.3. Périmètre
-Inclus
-    La gestion des inscriptions des joueurs :encodage manuel.
-    La génération des poules (4 joueurs).
-    Le calcul automatique des classements de poule (règles de départage).
-    La génération automatique du tableau final à élimination directe.
-    L’affichage public des poules, des matchs et des résultats sur un écran local, sans dépendance à Internet.
+### Inclus :
+* La gestion des inscriptions des joueurs :encodage manuel.
+* La génération des poules (4 joueurs).
+* Le calcul automatique des classements de poule (règles de départage).
+* La génération automatique du tableau final à élimination directe.
+* L’affichage public des poules, des matchs et des résultats sur un écran local, sans dépendance à Internet.
 
-Exclus
-    L’accès direct à l’application par les joueurs ou les spectateurs (usage strictement interne à la table de marque).
-    La gestion de la buvette et de la logistique matérielle (par exemple le nombre de barrières ou de tables).
-    La conservation des données d’un tournoi à l’autre (historique des éditions).
-    Les exclusions seront validées avec le client lors de la validation du cahier des charges.
+### Exclus :
+* L’accès direct à l’application par les joueurs ou les spectateurs (usage strictement interne à la table de marque).
+* La gestion de la buvette et de la logistique matérielle (par exemple le nombre de barrières ou de tables).
+* La conservation des données d’un tournoi à l’autre (historique des éditions).
+* Les exclusions seront validées avec le client lors de la validation du cahier des charges.
 
 ## 2.4. Règles métier
 * RM-01 (Format*  et constitution des poules). Les joueurs sont répartis en poules de 4 joueurs. La constitution des poules est aléatoire.
