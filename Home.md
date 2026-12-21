@@ -124,61 +124,61 @@ Fédération provinciale : destinataire du document de résultats (F-14). Elle n
 * Volume : environ 100 joueurs par édition.
 * Origine : saisie manuelle sur place.
 * Conservation et confidentialité : données strictement locales, pertes à la fermeture de l'application.
-|Opération|Acteur|Fonctionnalité|
-|---------|------|--------------|
-|Créer / importer|Organisateur|F-01, F-02|
-|Consulter|Organisateur|F-03, F-05, F-14, F-16|
-|Consulter (nom uniquement, lecture seule)|Participants|F-13|
-|Pointer (présence et paiement)|Organisateur|F-04|
+| Opération | Acteur | Fonctionnalité |
+|-----------|--------|----------------|
+| Créer / importer | Organisateur | F-01, F-02 |
+| Consulter | Organisateur | F-03, F-05, F-14, F-16 |
+| Consulter (nom uniquement, lecture seule) | Participants | F-13 |
+| Pointer (présence et paiement)|Organisateur | F-04 |
 
 ### D-02 — Poule
 Contenu : numéro de poule, liste des joueurs rattachés (D-01), liste des matchs de la poule (D-03), classement actualisé selon les règles de victoires (RM-03) et de départage (RM-04).
 * Volume : environ 25 à 30 poules par tournoi (hypothèse à vérifier : Q-01).
 * Origine : constituée par l’application à partir des joueurs encodés, selon RM-01 ; le classement est calculé par le système.
 * Conservation et confidentialité : durée à définir (Q-17). Les poules sont affichées publiquement (F-13).
-|Opération|Acteur|Fonctionnalité|
-|---------|------|--------------|
-|Générer|Organisateur|F-05|
-|Calculer le classement|Organisateur (calcul automatique)|F-11|
-|Consulter|Organisateur|F-11, F-12|
-|Consulter (lecture seule)|Participants|F-13|
+| Opération | Acteur | Fonctionnalité |
+|-----------|--------|----------------|
+|Générer | Organisateur | F-05 |
+|Calculer le classement | Organisateur (calcul automatique) | F-11 |
+|Consulter | Organisateur | F-11, F-12 |
+|Consulter (lecture seule) | Participants | F-13 |
 
 ### D-03 — Match
 * Contenu : identifiant, phase (poule, puis les tours du tableau final : par exemple 16es de finale, 8es, quarts, demi-finales, finale — voir Q-08), joueur 1 (D-01), joueur 2 (D-01), table attribuée, score détaillé par set, vainqueur (D-01), état (à venir, en cours, terminé), mention éventuelle d’un abandon ou d’un forfait (F-10).
 * Volume : environ 250 à 350 matchs au total sur la journée (hypothèse à vérifier : Q-01).
 * Origine : généré par l’application lors de la création des poules et du tableau final.
 * Conservation et confidentialité : durée à définir (Q-17). Les matchs et résultats sont affichés publiquement (F-13).
-|Opération|Acteur|Fonctionnalité|
-|---------|------|--------------|
-|Générer|Organisateur|F-05 (matchs de poule), F-12 (matchs du tableau final)|
-|Affecter une table|Organisateur|F-07|
-|Encoder un score|Organisateur|F-08|
-|Corriger un score|Organisateur|F-09|
-|Déclarer un abandon ou un forfait|Organisateur|F-10|
-|Consulter|Organisateur|F-07, F-11, F-14, F-16|
-|Consulter (lecture seule)|Participants|F-13|
+| Opération | Acteur | Fonctionnalité |
+|-----------|--------|----------------|
+| Générer | Organisateur | F-05 (matchs de poule), F-12 (matchs du tableau final) |
+| Affecter une table | Organisateur | F-07 |
+| Encoder un score | Organisateur | F-08 |
+| Corriger un score | Organisateur | F-09 |
+| Déclarer un abandon ou un forfait | Organisateur | F-10 |
+| Consulter | Organisateur | F-07, F-11, F-14, F-16 |
+| Consulter (lecture seule) | Participants | F-13 |
 
 ### D-04 — Tableau final
 * Contenu : les joueurs qualifiés (D-01) avec leur poule d’origine, leur rang et leur statut de tête de série (RM-05, RM-06), la position de chaque joueur dans l’arbre, et les matchs du tableau (D-03).
 * Volume : un tableau final à élimination directe par tableau ou un seul pour le tournoi (à préciser : Q-01).
 * Origine : généré à partir des classements de poule (F-12).
 * Conservation et confidentialité : durée à définir (Q-17). Le tableau final est affiché publiquement (F-13).
-|Opération|Acteur|Fonctionnalité|
-|---------|------|--------------|
-|Générer|Organisateur|F-12|
-|Modifier|Président|F-17|
-|Consulter|Organisateur|F-07, F-14, F-16|
-|Consulter (lecture seule)|Participants|F-13|
+| Opération | Acteur | Fonctionnalité |
+|-----------|--------|----------------|
+| Générer | Organisateur | F-12 |
+| Modifier | Président | F-17 |
+| Consulter | Organisateur | F-07, F-14, F-16 |
+| Consulter (lecture seule) | Participants | F-13 |
 
 ### D-06 — Utilisateur
 * Contenu : nom, rôle (président ou bénévole), moyen d’identification (à définir : Q-15).
 * Volume : 3 utilisateurs (le président et les deux bénévoles).
 * Origine : à définir (Q-15).
 * Conservation et confidentialité : le moyen d’identification est confidentiel ; durée de conservation à définir (Q-17).
-|Opération|Acteur|Fonctionnalité|
-|---------|------|--------------|
-|Consulter (pour identifier l’utilisateur)|Système|F-19
-|Créer / modifier|un utilisateur|— (à préciser : Q-15)|
+| Opération | Acteur | Fonctionnalité |
+|-----------|--------|----------------|
+| Consulter (pour identifier l’utilisateur) | Système | F-19 |
+| Créer / modifier|un utilisateur | — (à préciser : Q-15) |
 
 # 4\. Contraintes
 
