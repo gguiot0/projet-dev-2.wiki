@@ -9,12 +9,8 @@ Informations sur le document
 |2.0 | [à compléter] | Refonte de la liste des fonctionnalités (F-01 à F-15) et des tableaux d’opérations sur les données|
 |3.0 | 07/12/2026 | Refonte complète : contexte, acteurs, règles métier (ajout de RM-07 à RM-10), données (ajout de D-04 à D-06), fonctionnalités (ajout de F-16 à F-19) avec exigences et critères d’acceptation, exigences non fonctionnelles, contraintes, budget, planning, validation, maintenance, questions ouvertes, glossaire. Les identifiants des versions précédentes (RM-01 à RM-06, D-01 à D-03, F-01 à F-15) sont conservés.|
 # Déclaration d’usage de l’IA: 
-Autres usages de l’IA sur les versions 1.0 et 2.0 : [à compléter par le groupe]
-Vérification par l’équipe : [à compléter par le groupe : relecture effectuée, corrections apportées]
-Apport et coût de cet usage (analyse réflexive) : [à compléter par le groupe]
-Conventions d’identification
-Chaque élément du cahier des charges reçoit un identifiant unique. Ces identifiants permettent d’y faire référence partout : dans le document lui-même, dans les diagrammes UML, les tests, les issues GitHub et lors de la recette. Un identifiant, une fois attribué, n’est jamais modifié ni réutilisé : les nouveaux éléments reçoivent le numéro suivant.
-
+* Utilisation partielle de l'IA.
+* Uniquement pour donner des idées, avec verifications et tests.
 # 1. Contexte
 ## 1.1. Présentation du client / de l’entreprise
 * Le TTC Les Raquettes du Bois est un club de tennis de table situé à Ottignies. Il compte une soixantaine de membres. Son comité est composé de trois personnes : Marc Delvaux, président bénévole, et deux membres du comité, Jacques et René.
