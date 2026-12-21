@@ -1,4 +1,4 @@
-Cahier des charges — Gestion du tournoi de tennis de table du TTC Les Raquettes du Bois
+# Cahier des charges — Gestion du tournoi de tennis de table du TTC Les Raquettes du Bois
 Informations sur le document
 Titre : Cahier des charges — Gestion du tournoi de tennis de table du TTC Les Raquettes du Bois
 Auteurs : Groupe 2TL2-5
@@ -16,13 +16,13 @@ Chaque élément du cahier des charges reçoit un identifiant unique. Ces identi
 
 # 1. Contexte
 1.1. Présentation du client / de l’entreprise
-Le TTC Les Raquettes du Bois est un club de tennis de table situé à Ottignies. Il compte une soixantaine de membres. Son comité est composé de trois personnes : Marc Delvaux, président bénévole, et deux membres du comité, Jacques et René.
+* Le TTC Les Raquettes du Bois est un club de tennis de table situé à Ottignies. Il compte une soixantaine de membres. Son comité est composé de trois personnes : Marc Delvaux, président bénévole, et deux membres du comité, Jacques et René.
 
-Le club organise l’Open de la Saint-Nicolas, un tournoi qui réunit, au début du mois de décembre, une centaine de joueurs venus de toute la province. Le tournoi se déroule sur une journée complète : les joueurs, répartis sur quatre tableaux (voir Q-01), disputent des poules le matin, puis un tableau final à élimination directe l’après-midi.
+* Le club organise l’Open de la Saint-Nicolas, un tournoi qui réunit, au début du mois de décembre, une centaine de joueurs venus de toute la province. Le tournoi se déroule sur une journée complète : les joueurs, répartis sur quatre tableaux (voir Q-01), disputent des poules le matin, puis un tableau final à élimination directe l’après-midi.
 
-L’organisation (inscriptions, poules, feuilles de match) est assurée par Marc Delvaux. Le jour du tournoi, Jacques et René tiennent la table de marque.
+* L’organisation (inscriptions, poules, feuilles de match) est assurée par Marc Delvaux. Le jour du tournoi, Jacques et René tiennent la table de marque.
 
-Pour le club, deux enjeux dominent cette journée : la fiabilité des classements et des scores, et le respect du créneau de salle (de 9 h à 20 h).
+* Pour le club, deux enjeux dominent cette journée : la fiabilité des classements et des scores, et le respect du créneau de salle (de 9 h à 20 h).
 
 1.2. Présentation du projet
 Situation actuelle. Marc Delvaux prépare le tournoi avec des fichiers Excel conçus en interne (macros comprises) : inscriptions, tirage des poules et préparation des feuilles de match. Le jour J, deux membres du comité tiennent la table de marque : ils encodent les scores en direct et gèrent les joueurs sur place. Cette organisation pose trois problèmes :
