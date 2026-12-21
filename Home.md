@@ -54,8 +54,10 @@ Une application qui accompagne l’organisateur de l’inscription des joueurs �
     Inscriptions, poules, feuilles de match imprimées, encodage des scores et tableau final à élimination directe sont gérés par l’outil. Critère : toutes les fonctionnalités indispensables (section 3.1) sont validées en recette.
 * Supprimer la recopie manuelle des résultats pour la fédération
     L’outil génère le document destiné à la fédération (F-14). Critère : pour chaque match terminé, le document contient les numéros de licence des deux joueurs et le score, conformément au modèle fourni par le client.
+
 ### Plus-value attendue
-    Élimination des erreurs de classement et des contestations le jour du tournoi ; gain de temps pour l’organisateur, qui n’a plus à effectuer les vérifications de la veille ; suppression de la recopie manuelle des résultats destinés à la fédération provinciale (plusieurs heures économisées après l’événement).
+
+Élimination des erreurs de classement et des contestations le jour du tournoi ; gain de temps pour l’organisateur, qui n’a plus à effectuer les vérifications de la veille ; suppression de la recopie manuelle des résultats destinés à la fédération provinciale (plusieurs heures économisées après l’événement).
 
 # 2. Description générale
 ## 2.1. Vue d’ensemble du produit et de son environnement
