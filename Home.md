@@ -14,7 +14,7 @@ Apport et coût de cet usage (analyse réflexive) : [à compléter par le groupe
 Conventions d’identification
 Chaque élément du cahier des charges reçoit un identifiant unique. Ces identifiants permettent d’y faire référence partout : dans le document lui-même, dans les diagrammes UML, les tests, les issues GitHub et lors de la recette. Un identifiant, une fois attribué, n’est jamais modifié ni réutilisé : les nouveaux éléments reçoivent le numéro suivant.
 
-1. Contexte
+# 1. Contexte
 1.1. Présentation du client / de l’entreprise
 Le TTC Les Raquettes du Bois est un club de tennis de table situé à Ottignies. Il compte une soixantaine de membres. Son comité est composé de trois personnes : Marc Delvaux, président bénévole, et deux membres du comité, Jacques et René.
 
@@ -51,7 +51,7 @@ Plus-value attendue. Élimination des erreurs de classement et des contestations
 
 Risques en cas de non-réalisation, alternatives. Les dysfonctionnements du fichier Excel actuel persistent et le risque d’erreur de classement le jour du tournoi demeure ; la vérification manuelle de la nuit précédente se poursuit. Le client a cherché des logiciels de gestion de tournoi : il en existe de génériques, mais aucun ne correspond exactement à son règlement, notamment pour les cas de départage en poule. L’alternative consiste donc à poursuivre avec Excel et ses macros, au détriment de la fiabilité de l’événement.
 
-2. Description générale
+# 2. Description générale
 2.1. Vue d’ensemble du produit et de son environnement
 Environnement cible. L’application est utilisée le jour du tournoi par les membres du comité, à la table de marque, sur un ordinateur : le client ne souhaite ni tablette ni téléphone. Le matériel disponible est à confirmer (Q-18).
 Fonctionnement hors ligne. L’application fonctionne sur l’ordinateur de la table de marque, sans connexion Internet, afin de garantir la fiabilité et de s’affranchir des aléas de réseau dans la salle.
