@@ -124,6 +124,7 @@ Fédération provinciale : destinataire du document de résultats (F-14). Elle n
 * Volume : environ 100 joueurs par édition.
 * Origine : saisie manuelle sur place.
 * Conservation et confidentialité : données strictement locales, pertes à la fermeture de l'application.
+
 | Opération | Acteur | Fonctionnalité |
 | --------- | ------ | -------------- |
 | Créer / importer | Organisateur | F-01, F-02 |
@@ -136,6 +137,7 @@ Contenu : numéro de poule, liste des joueurs rattachés (D-01), liste des match
 * Volume : environ 25 à 30 poules par tournoi (hypothèse à vérifier : Q-01).
 * Origine : constituée par l’application à partir des joueurs encodés, selon RM-01 ; le classement est calculé par le système.
 * Conservation et confidentialité : durée à définir (Q-17). Les poules sont affichées publiquement (F-13).
+
 | Opération | Acteur | Fonctionnalité |
 |-----------|--------|----------------|
 |Générer | Organisateur | F-05 |
@@ -148,6 +150,7 @@ Contenu : numéro de poule, liste des joueurs rattachés (D-01), liste des match
 * Volume : environ 250 à 350 matchs au total sur la journée (hypothèse à vérifier : Q-01).
 * Origine : généré par l’application lors de la création des poules et du tableau final.
 * Conservation et confidentialité : durée à définir (Q-17). Les matchs et résultats sont affichés publiquement (F-13).
+
 | Opération | Acteur | Fonctionnalité |
 |-----------|--------|----------------|
 | Générer | Organisateur | F-05 (matchs de poule), F-12 (matchs du tableau final) |
@@ -163,6 +166,7 @@ Contenu : numéro de poule, liste des joueurs rattachés (D-01), liste des match
 * Volume : un tableau final à élimination directe par tableau ou un seul pour le tournoi (à préciser : Q-01).
 * Origine : généré à partir des classements de poule (F-12).
 * Conservation et confidentialité : durée à définir (Q-17). Le tableau final est affiché publiquement (F-13).
+
 | Opération | Acteur | Fonctionnalité |
 |-----------|--------|----------------|
 | Générer | Organisateur | F-12 |
@@ -175,6 +179,7 @@ Contenu : numéro de poule, liste des joueurs rattachés (D-01), liste des match
 * Volume : 3 utilisateurs (le président et les deux bénévoles).
 * Origine : à définir (Q-15).
 * Conservation et confidentialité : le moyen d’identification est confidentiel ; durée de conservation à définir (Q-17).
+
 | Opération | Acteur | Fonctionnalité |
 |-----------|--------|----------------|
 | Consulter (pour identifier l’utilisateur) | Système | F-19 |
