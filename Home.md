@@ -1,12 +1,13 @@
 # Cahier des charges — Gestion du tournoi de tennis de table du TTC Les Raquettes du Bois
 Informations sur le document
-Titre : Cahier des charges — Gestion du tournoi de tennis de table du TTC Les Raquettes du Bois
-Auteurs : Groupe 2TL2-5
-Date de validation par le client : en attente de validation par Marc Delvaux
-Version	Date	Modification
-1.0	29/10/2026	Première version suite à l’entretien avec le client
-2.0	[à compléter]	Refonte de la liste des fonctionnalités (F-01 à F-15) et des tableaux d’opérations sur les données
-3.0	07/12/2026	Refonte complète : contexte, acteurs, règles métier (ajout de RM-07 à RM-10), données (ajout de D-04 à D-06), fonctionnalités (ajout de F-16 à F-19) avec exigences et critères d’acceptation, exigences non fonctionnelles, contraintes, budget, planning, validation, maintenance, questions ouvertes, glossaire. Les identifiants des versions précédentes (RM-01 à RM-06, D-01 à D-03, F-01 à F-15) sont conservés.
+### Titre : Cahier des charges — Gestion du tournoi de tennis de table du TTC Les Raquettes du Bois
+### Auteurs : Groupe 2TL2-5
+### Date de validation par le client : en attente de validation par Marc Delvaux
+|Version | Date | Modification|
+|--------|------|-------------|
+|1.0 | 29/10/2026 | Première version suite à l’entretien avec le client|
+|2.0 | [à compléter] | Refonte de la liste des fonctionnalités (F-01 à F-15) et des tableaux d’opérations sur les données|
+|3.0 | 07/12/2026 | Refonte complète : contexte, acteurs, règles métier (ajout de RM-07 à RM-10), données (ajout de D-04 à D-06), fonctionnalités (ajout de F-16 à F-19) avec exigences et critères d’acceptation, exigences non fonctionnelles, contraintes, budget, planning, validation, maintenance, questions ouvertes, glossaire. Les identifiants des versions précédentes (RM-01 à RM-06, D-01 à D-03, F-01 à F-15) sont conservés.|
 # Déclaration d’usage de l’IA: 
 Autres usages de l’IA sur les versions 1.0 et 2.0 : [à compléter par le groupe]
 Vérification par l’équipe : [à compléter par le groupe : relecture effectuée, corrections apportées]
